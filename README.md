@@ -17,7 +17,7 @@ Aktuell: Version 1.3, rund 36 MB. Du brauchst Android 10 oder neuer. Die App lä
 
 ## Installieren
 
-1. Diese Seite **auf dem Android-Handy** öffnen und oben auf **App herunterladen** tippen. Warnt der Browser vor der Datei, das Herunterladen bestätigen.
+1. Diese Seite **auf dem Android-Handy** öffnen, etwas nach unten wischen und auf **App herunterladen** tippen. Warnt der Browser vor der Datei, das Herunterladen bestätigen.
 2. Die Datei **Trail-Analyzer.apk** öffnen: über die Meldung im Browser oder in der App „Dateien“ unter „Downloads“.
 3. Fragt Android nach **unbekannten Apps**: auf „Einstellungen“ tippen, für diesen Browser erlauben und zurückgehen.
 4. Auf **Installieren** tippen. Bietet Google Play Protect einen Scan an, kannst du ihn ruhig machen lassen.
